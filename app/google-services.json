@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "873935963253",
+    "firebase_url": "https://api-cars-30bfd.firebaseio.com",
+    "project_id": "api-cars-30bfd",
+    "storage_bucket": "api-cars-30bfd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873935963253:android:b068a04b1f63ebc5",
+        "android_client_info": {
+          "package_name": "com.example.mostafaeisam.apicars"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "873935963253-1pmljknga8pove3fg0sevq6329mngh8j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwgFSaoXV_lT8HVSGlRzzmf2-fh3NlGAk"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
